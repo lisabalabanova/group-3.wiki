@@ -18,6 +18,8 @@
 * Балабанова Елизавета: задача №13, страница 44.
 * Шумаков Денис: задача №11, страница 40.
 
+## Ссылка на docker: 
+[ссылка](https://hub.docker.com/r/asphyxias/newcon/tags)
 
 ## Схема git:
 ![Схема git](https://sun9-11.userapi.com/impg/mlKtVwhRotNYqAjXu0X82S5qzPwojV8ViE_B0w/ob9nAVboZDg.jpg?size=1381x576&quality=96&sign=ea2fb8bca5bd9d0232c01512d2eb29bb&type=album)
